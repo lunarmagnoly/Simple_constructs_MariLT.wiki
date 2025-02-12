@@ -1,0 +1,11 @@
+#Welcome to the Simple_constructs_MariLT wiki!
+ 
+## Peamised teemad
+
+- [Lineaarsed programmid](https://github.com/lunarmagnoly/Simple_constructs_MariLT/wiki)
+- [Valikud](https://github.com/lunarmagnoly/Simple_constructs_MariLT/wiki)
+- [Kordused](https://github.com/lunarmagnoly/testRepo/wiki/_new)
+- [Järjend/List](https://github.com/lunarmagnoly/Simple_constructs_MariLT/wiki)
+- [Kasutajate funktsioonid](https://github.com/lunarmagnoly/Simple_constructs_MariLT/wiki)
+- [Töö failidega](https://github.com/lunarmagnoly/Simple_constructs_MariLT/wiki)
+- [Sõnastikud/Dictionary](https://github.com/lunarmagnoly/Simple_constructs_MariLT/wiki)
