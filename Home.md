@@ -2,7 +2,7 @@
  
 ## Peamised teemad
 
-- [Lineaarsed programmid](https://github.com/lunarmagnoly/Simple_constructs_MariLT/wiki)
+- [Lineaarsed programmid](https://github.com/lunarmagnoly/Simple_constructs_MariLT/wiki/Lineaarsed-programmid)
 - [Valikud](https://github.com/lunarmagnoly/Simple_constructs_MariLT/wiki)
 - [Kordused](https://github.com/lunarmagnoly/testRepo/wiki/_new)
 - [Järjend/List](https://github.com/lunarmagnoly/Simple_constructs_MariLT/wiki)
