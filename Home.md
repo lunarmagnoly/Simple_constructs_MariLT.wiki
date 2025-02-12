@@ -3,7 +3,7 @@
 ## Peamised teemad
 
 - [Lineaarsed programmid](https://github.com/lunarmagnoly/Simple_constructs_MariLT/wiki/Lineaarsed-programmid)
-- [Valikud](https://github.com/lunarmagnoly/Simple_constructs_MariLT/wiki)
+- [Valikud](https://github.com/lunarmagnoly/Simple_constructs_MariLT/wiki/Valikud)
 - [Kordused](https://github.com/lunarmagnoly/testRepo/wiki/_new)
 - [Järjend/List](https://github.com/lunarmagnoly/Simple_constructs_MariLT/wiki)
 - [Kasutajate funktsioonid](https://github.com/lunarmagnoly/Simple_constructs_MariLT/wiki)
