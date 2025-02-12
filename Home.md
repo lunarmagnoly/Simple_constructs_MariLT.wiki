@@ -1,4 +1,4 @@
-#Welcome to the Simple_constructs_MariLT wiki!
+# Welcome to the Simple_constructs_MariLT wiki!
  
 ## Peamised teemad
 
